@@ -1,0 +1,14 @@
+{
+  "name": "maya-english",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maya English - aplikasi belajar bahasa Inggris",
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/assets": "^4.0.0"
+  }
+}
